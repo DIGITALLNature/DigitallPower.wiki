@@ -1,8 +1,29 @@
 # What is DigitallPower CLI?
 
+DIGITALLPOWER - the dotnet tool for the PowerPlatform from DIGITALL.
+A swiss army knife for all ALM issues where PAC still has weaknesses.
+
+Currently focusing the requirements of DIGITALL in the development, deployment and operation of PowerPlatform solutions.
+
+With the goal of universally helping the community.
+
 ## Install DigitallPower CLI
 
+```dotnetcli
+dotnet tool update  -g dgtp
+```
+
+## Update DigitallPower CLI
+
+```dotnetcli
+dotnet tool update -g dgtp
+```
+
 ## Uninstall DigitallPower CLI
+
+```dotnetcli
+dotnet tool uninstall -g dgtp
+```
 
 # Commands
 
