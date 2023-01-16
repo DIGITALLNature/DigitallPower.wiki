@@ -4,7 +4,7 @@
 
 ## Uninstall DigitallPower CLI
 
-## Commands
+# Commands
 
 This table lists the ommands used in the DigitallPower CLI.
 
