@@ -10,7 +10,7 @@ With the goal of universally helping the community.
 ## Install DigitallPower CLI
 
 ```dotnetcli
-dotnet tool update  -g dgtp
+dotnet tool install -g dgtp
 ```
 
 ## Update DigitallPower CLI
