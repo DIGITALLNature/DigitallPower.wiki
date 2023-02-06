@@ -10,19 +10,19 @@ With the goal of universally helping the community.
 ## Install DigitallPower CLI
 
 ```dotnetcli
-dotnet tool install -g dgtp
+dotnet tool install -g dgt.power
 ```
 
 ## Update DigitallPower CLI
 
 ```dotnetcli
-dotnet tool update -g dgtp
+dotnet tool update -g dgt.power
 ```
 
 ## Uninstall DigitallPower CLI
 
 ```dotnetcli
-dotnet tool uninstall -g dgtp
+dotnet tool uninstall -g dgt.power
 ```
 
 # Commands
