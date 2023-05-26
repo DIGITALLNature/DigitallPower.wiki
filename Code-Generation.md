@@ -49,6 +49,7 @@ For the sake of clarity, the chapters on configuration file parameters are separ
   * [Output management](#output-management-1)
 * [TypeScript specific parameters](#typescript-specific-parameters)
   * [Filters](#filters-2)
+  * [Additional content](#additional-content-1)
   * [Output management](#output-management-2)
 
 ## General parameters
