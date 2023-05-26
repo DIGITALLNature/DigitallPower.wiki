@@ -32,11 +32,11 @@ This table lists the ommands used in the DigitallPower CLI.
 |Command|Description|
 |-------|-----------|
 |[dgtp profile](Profile)|Managed authentication profiles.|
-|[dgtp analyze](Analyze)|Analyse specific Dataverse Artefacts.|
+|[dgtp analyze](Analyze)|Analyse specific Dataverse artifacts.|
 |[dgtp codegeneration](code-generation)|Generates .cs, .ts and metadata.xml model files for Dataverse.|
-|[dgtp export](commands/export.md)|Export specific Dataverse Artefacts.|
-|[dgtp import](commands/import.md)|Import specific Dataverse Artefacts.|
+|[dgtp export](commands/export.md)|Export specific Dataverse artifacts.|
+|[dgtp import](commands/import.md)|Import specific Dataverse artifacts.|
 |[dgtp maintaince](commands/maintaince.md)|Handles Authentication.|
-|[dgtp push](commands/push.md)|Import assembly Dataverse Artefacts.|
+|[dgtp push](commands/push.md)|Import assembly Dataverse artifacts.|
 
 > For the complete list of supported commands run the `dgtp` command or `dgtp` \<subcommand> - for example: `dgtp codegeneration`.
