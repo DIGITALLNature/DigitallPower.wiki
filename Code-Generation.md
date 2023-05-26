@@ -121,9 +121,9 @@ To define how the output should look like or for which targets you want generate
 
 |Parameter|Value type|Default|Description|
 |---|---|---|---|
-|EntityFilters|see below||TypeScript only (shrink imports, e.g. odata query or form open)|
-|EntityFormFilters|see below||Generate classes only for these forms, including only the defined attributes, optionsets, tabs, sections and grids.|
-|EntityRefFilter|see below||TypeScript only (shrink imports, e.g. odata query or form open)|
+|EntityFilters|[see below](#entityfilters--entityreffilters)||TypeScript only (shrink imports, e.g. odata query or form open)|
+|EntityFormFilters|[see below](#entityformfilters)||Generate classes only for these forms, including only the defined attributes, optionsets, tabs, sections and grids.|
+|EntityRefFilter|[see below](#entityfilters--entityreffilters)||TypeScript only (shrink imports, e.g. odata query or form open)|
 |Forms|string[]|`[]`|List all forms for which classes should be generated.|
 |OnlyFormsFromSolutions|bool|`false`|Generate form classes only for forms included in the solutions defined in the [`Solutions`](#filters) parameter above|
 
@@ -137,7 +137,7 @@ To define how the output should look like or for which targets you want generate
 |---|---|---|---|
 |TypingPath|string|`\"\"../../Typings/Xrm/index.d.ts\"\"`|TypeScript typings, e.g. ../../Typings/Xrm/index.d.ts|
 
-#### `EntityFilters`
+#### `EntityFilters` / `EntityRefFilters`
 |Parameter|Value type|Default|Description|
 |---|---|---|---|
 |Entity|string||Logical name of the table for which the model is to be generated.|
