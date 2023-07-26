@@ -52,6 +52,8 @@ For the sake of clarity, the chapters on configuration file parameters are separ
   * [Additional content](#additional-content-1)
   * [Output management](#output-management-2)
 
+As an introduction to the config topic, please have a look at the [examples listed below](#examples).
+
 ## General parameters
 
 ### Required parameters
@@ -135,7 +137,7 @@ To define how the output should look like or for which targets you want generate
 ### Output management
 |Parameter|Value type|Default|Description|
 |---|---|---|---|
-|TypingPath|string|`\"\"../../Typings/Xrm/index.d.ts\"\"`|TypeScript typings, e.g. ../../Typings/Xrm/index.d.ts|
+|TypingPath|string|`"../../Typings/Xrm/index.d.ts"`|TypeScript typings, e.g. ../../Typings/Xrm/index.d.ts|
 
 #### `EntityFilters` / `EntityRefFilters`
 |Parameter|Value type|Default|Description|
